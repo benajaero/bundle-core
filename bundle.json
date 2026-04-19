@@ -1,0 +1,9 @@
+{
+  "name": "core",
+  "version": "0.1.0",
+  "description": "Curated core collection of public domain works for Civilisation",
+  "repository": "https://github.com/benajaero/bundle-core",
+  "license": "CC0-1.0",
+  "works": {},
+  "authors": {}
+}
